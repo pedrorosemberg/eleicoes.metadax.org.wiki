@@ -1,0 +1,1 @@
+Devido aose acessos vindos dos Estados Unidos e Argentina, optamos por restringir TODO o tráfego externo. Quase metade do tráfego registrado nos últimos dias foram externos. Assim, é importante dizer que a aplicação web não estará exposta. Essa ação foi considerada como ação mitigatória pois esse tráfego registrado é considerado anormal.
